@@ -1,0 +1,36 @@
+.Cart{
+  margin-right: 4%;
+  border: 1px solid black; 
+  background-color: rgb(238, 238, 234);
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px; 
+  box-shadow: 0px 0px 10px ;
+
+}
+.Cart:hover{
+  cursor: pointer;
+  background-color: white;
+  
+}
+
+
+img{
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px ; 
+  width: 300px;
+}
+.food-container{
+  display: flex;
+  margin-top: 4%;
+  justify-content: center;
+  
+ 
+  
+}
+.cost{
+  color: red;
+}
+.tittle{
+  text-align: center;
+}
